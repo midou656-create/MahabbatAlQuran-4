@@ -1,0 +1,6 @@
+{
+  "name": "محبة القرآن",
+  "description": "تطبيق محبة القرآن لإدارة الحلقات القرآنية ومتابعة الحفظ والمراجعة والحضور محلياً دون إنترنت",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
